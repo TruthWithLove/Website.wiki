@@ -1,4 +1,4 @@
-We are in the middle of the "me" generation, but there is a balance and a cost if we cross the line of self-fulfillment into selfishness, overindulgence.
+We are in the middle of the "me" generation, but there is a balance and a cost if we cross the line of self-fulfillment into selfishness, and overindulgence.  The perspective of otherness is what grows, heals and unites a healthy community.
 
 Both lack of fulfillment and excess leads to different types of blindness.  We need to know ourselves to know what balance is appropriate for ourselves, and understand that others may need less or more of one thing (or the other) in order to find balance, their inner truth, and help each other commune with the one true creator; God.
 
